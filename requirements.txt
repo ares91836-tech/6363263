@@ -1,0 +1,4 @@
+PyQt6
+pycryptodome
+openpyxl  # 用于处理Excel文件
+python-docx  # 用于处理Word文件
